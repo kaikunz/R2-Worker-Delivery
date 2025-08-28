@@ -1,0 +1,19 @@
+{
+  "name": "r2-worker",
+  "compatibility_date": "2025-05-15",
+  "main": "src/index.js",
+  "account_id": "1a71a7c2342f0338b86b741b9bfe0171",
+  "workers_dev": true,
+
+  "vars": {
+    "SECRET_KEY": "kinmha112!@"
+  },
+
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "kaichan",
+      "preview_bucket_name": "kaichan"
+    }
+  ]
+}
