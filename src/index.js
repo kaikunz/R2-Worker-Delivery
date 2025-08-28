@@ -1,4 +1,4 @@
-const SECRET_KEY = "kinmha112!@"; 
+const SECRET_KEY = "#########"; 
 
 export default {
   async fetch(request, env, ctx) {
