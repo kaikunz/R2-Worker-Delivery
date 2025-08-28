@@ -9,11 +9,11 @@ export default {
     const sig = url.searchParams.get("h");
 
     if (!expires || !sig || Date.now() > parseInt(expires) * 1000) {
-      return new Response("contact: support@kaichan.co", { status: 403 });
+      return new Response("contact: #####", { status: 403 });
     }
     const expectedSig = await generateSignature(pathname + expires, SECRET_KEY);
     if (sig !== expectedSig) {
-      return new Response("contact: support@kaichan.co", { status: 403 });
+      return new Response("contact: #####", { status: 403 });
     }
 
     const key = decodeURIComponent(pathname.slice(1));
@@ -32,7 +32,7 @@ export default {
         }
       });
       if (!object) {
-        return new Response("contact: support@kaichan.co", { status: 404 });
+        return new Response("contact: #####", { status: 404 });
       }
 
       const totalSize = object.size;
@@ -64,7 +64,7 @@ export default {
 
     const object = await env.BUCKET.get(key);
     if (!object || !object.body) {
-      return new Response("contact: support@kaichan.co", { status: 404 });
+      return new Response("contact: #####", { status: 404 });
     }
 
     const headers = new Headers();
